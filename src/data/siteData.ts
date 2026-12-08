@@ -1,12 +1,21 @@
+import heroCraneImg from '../assets/images/hero_crawler_boom_1795360183376.jpg';
+import constructionLiftImg from '../assets/images/construction_structural_lift_1795360198878.jpg';
+import machineryMoveImg from '../assets/images/industrial_machinery_move_1795360194342.jpg';
+import infrastructureBridgeImg from '../assets/images/infrastructure_bridge_crane_1795360169177.jpg';
+import equipmentLoadingImg from '../assets/images/equipment_loading_yard_1795360161487.jpg';
+import warehouseHandlingImg from '../assets/images/warehouse_factory_handling_1795360171736.jpg';
+import towerCraneImg from '../assets/images/tower_crane_skyline_1795360170729.jpg';
+import duskCtaImg from '../assets/images/cta_dusk_crane_silhouette_1795360180917.jpg';
+
 export const MEDIA = {
-  heroCrane: '/src/assets/images/hero_crawler_boom_1795360183376.jpg',
-  constructionLift: '/src/assets/images/construction_structural_lift_1795360198878.jpg',
-  machineryMove: '/src/assets/images/industrial_machinery_move_1795360194342.jpg',
-  infrastructureBridge: '/src/assets/images/infrastructure_bridge_crane_1795360169177.jpg',
-  equipmentLoading: '/src/assets/images/equipment_loading_yard_1795360161487.jpg',
-  warehouseHandling: '/src/assets/images/warehouse_factory_handling_1795360171736.jpg',
-  towerCrane: '/src/assets/images/tower_crane_skyline_1795360170729.jpg',
-  duskCta: '/src/assets/images/cta_dusk_crane_silhouette_1795360180917.jpg',
+  heroCrane: heroCraneImg,
+  constructionLift: constructionLiftImg,
+  machineryMove: machineryMoveImg,
+  infrastructureBridge: infrastructureBridgeImg,
+  equipmentLoading: equipmentLoadingImg,
+  warehouseHandling: warehouseHandlingImg,
+  towerCrane: towerCraneImg,
+  duskCta: duskCtaImg,
 } as const;
 
 export const COMPANY_INFO = {
