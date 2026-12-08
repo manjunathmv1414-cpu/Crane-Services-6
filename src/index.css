@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-signal-red: #99120B;
+  --color-signal-red-hover: #7D0E08;
+  --color-ivory: #EFF1ED;
+  --color-ivory-muted: #E3E6DE;
+  --color-olive-gold: #BCBD8B;
+  --color-forest-olive: #717744;
+  --color-forest: #021202;
+  --color-forest-elevated: #0A1D0A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #EFF1ED;
+    color: #021202;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #99120B;
+    outline-offset: 2px;
+  }
+}
+
+.blueprint-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(188, 189, 139, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(188, 189, 139, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.blueprint-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(113, 119, 68, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(113, 119, 68, 0.11) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes craneRotateSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cableSlide {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+.animate-crane-dial {
+  animation: craneRotateSlow 75s linear infinite;
+}
+
+.animate-cable-subtle {
+  animation: cableSlide 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-crane-dial,
+  .animate-cable-subtle {
+    animation: none !important;
+  }
+}
